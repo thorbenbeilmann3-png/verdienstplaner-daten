@@ -1,6 +1,6 @@
 {
- "version": "2026-10-26",
- "aenderungen": "Nachtzuschlag Hessen je Tätigkeit (Objektschutz 12 %, sonst 25 %), Urlaubsgeld Hessen nur bei Zusage im Arbeitsvertrag, neue Werte und Neuigkeiten für 2027.",
+ "version": "2027-01-01",
+ "aenderungen": "Werte ab 01.01.2027: Mindestlohn 14,60 €, Minijob-Grenze 633 €, Krankenkassen-Zusatzbeiträge 2027, Tarif NRW 2027. Bayern: noch kein Tarifabschluss für 2027 (Verhandlung 15.01.2027), Werte 2026 bleiben vorerst.",
  "tarif": {
   "BW": {
    "lauf": "01.01.2026–31.12.2027",
@@ -35,7 +35,7 @@
    "nb": 6,
    "so": 26,
    "ft": 100,
-   "note": "Flüchtlingsunterkünfte inkl. 1,50 € Zulage."
+   "note": "Flüchtlingsunterkünfte inkl. 1,50 € Zulage. Für 2027 noch kein Tarifabschluss (Stand 27.12.2026, nächste Verhandlung 15.01.2027), Werte 2026 bleiben vorerst."
   },
   "BE": {
    "lauf": "01.01.2026–31.12.2027",
@@ -166,22 +166,22 @@
    "ft": 100
   },
   "NW": {
-   "lauf": "01.04.2025–31.12.2026",
+   "lauf": "01.01.2027–31.12.2027",
    "g": [
-    15.11,
+    15.7,
     18.47,
-    17.91,
-    21.83,
-    22.28,
+    18.54,
+    22.59,
+    23.06,
     14.95,
-    16.84
+    17.43
    ],
    "n": 18,
    "nv": 20,
    "nb": 6,
    "so": 50,
    "ft": 100,
-   "note": "Objektschutz und Flüchtlingsunterkünfte: Werte ab 01.02.2026."
+   "note": "Objektschutz 15,70 €, Revier 18,54 €, GSSK 22,59 €, Fachkraft 23,06 €, Flüchtlingsunterkünfte 17,43 € ab 01.01.2027. NSL- und Veranstaltungsdienst-Wert 2027 noch nicht belegt, alte Werte stehen noch drin."
   },
   "RP": {
    "lauf": "01.01.2026–31.12.2027",
@@ -303,11 +303,11 @@
   ],
   [
    "AOK Hessen",
-   2.98
+   3.18
   ],
   [
    "AOK Niedersachsen",
-   2.98
+   2.79
   ],
   [
    "AOK Nordost",
@@ -319,11 +319,11 @@
   ],
   [
    "AOK PLUS",
-   3.1
+   3.38
   ],
   [
    "AOK Rheinland-Pfalz/Saarland",
-   2.47
+   2.68
   ],
   [
    "AOK Rheinland/Hamburg",
@@ -339,7 +339,7 @@
   ],
   [
    "BAHN-BKK",
-   3.65
+   3.1
   ],
   [
    "BARMER",
@@ -351,11 +351,11 @@
   ],
   [
    "BIG direkt gesund",
-   3.69
+   3.39
   ],
   [
    "BKK 24",
-   4.39
+   3.84
   ],
   [
    "BKK Akzo Nobel Bayern",
@@ -379,11 +379,11 @@
   ],
   [
    "BKK Faber-Castell & Partner",
-   2.48
+   2.78
   ],
   [
    "BKK firmus",
-   2.18
+   2.48
   ],
   [
    "BKK Freudenberg",
@@ -403,7 +403,7 @@
   ],
   [
    "BKK Melitta HMR",
-   3.9
+   3.6
   ],
   [
    "BKK mkk – meine krankenkasse",
@@ -423,7 +423,7 @@
   ],
   [
    "BKK Public",
-   2.5
+   2.8
   ],
   [
    "BKK SBH",
@@ -439,11 +439,11 @@
   ],
   [
    "BKK VDN",
-   3.19
+   3.59
   ],
   [
    "BKK VerbundPlus",
-   3.89
+   3.59
   ],
   [
    "BKK Werra-Meissner",
@@ -479,7 +479,7 @@
   ],
   [
    "energie-BKK",
-   3.98
+   3.64
   ],
   [
    "HEK – Hanseatische Krankenkasse",
@@ -519,15 +519,15 @@
   ],
   [
    "KNAPPSCHAFT",
-   4.3
+   3.5
   ],
   [
    "mhplus Krankenkasse",
-   3.86
+   3.54
   ],
   [
    "Mobil Krankenkasse",
-   3.89
+   3.69
   ],
   [
    "novitas bkk",
@@ -535,7 +535,7 @@
   ],
   [
    "Pronova BKK",
-   3.7
+   3.6
   ],
   [
    "R+V BKK",
@@ -547,7 +547,7 @@
   ],
   [
    "SBK",
-   3.8
+   3.29
   ],
   [
    "SECURVITA",
@@ -555,7 +555,7 @@
   ],
   [
    "SKD BKK",
-   2.98
+   3.65
   ],
   [
    "Techniker Krankenkasse (TK)",
@@ -563,15 +563,15 @@
   ],
   [
    "TUI BKK",
-   2.5
+   2.7
   ],
   [
    "VIACTIV Krankenkasse",
-   4.19
+   3.89
   ],
   [
    "vivida bkk",
-   3.79
+   3.59
   ],
   [
    "WMF BKK",
@@ -618,8 +618,8 @@
   }
  },
  "k26": {
-  "MINDESTLOHN": 13.9,
-  "MINIJOB": 603,
+  "MINDESTLOHN": 14.6,
+  "MINIJOB": 633,
   "MIDI_BIS": 2000
  },
  "regeln": {
